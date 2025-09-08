@@ -1,0 +1,199 @@
+html {
+  scroll-behavior: smooth ;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+img {
+  object-fit: cover;
+}
+
+body {
+  background-color: azure;
+}
+
+nav {
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  font-size: 20px;
+}
+
+nav a.logo {
+  font-size: 50px;
+  color: blueviolet;
+  font-weight: bold;
+}
+
+nav .links a:not(:last-child) {
+  margin-right: 20px;
+}
+
+nav .login button {
+  padding: 8px 14px;
+  border: none;
+  margin-right: 14px;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+nav .login button.singup {
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  margin-left: 14px;
+}
+
+header {
+  padding: 0 80px;
+  height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .left {
+  width: 700px;
+}
+
+header .left h1 {
+  font-size: 80px;
+}
+
+header .left h1 span {
+  color: rebeccapurple;
+}
+
+header .left p {
+  margin: 40px 0;
+  color: #777;
+}
+
+header .left a {
+  display: flex;
+  align-items: center;
+  background: black;
+  width: 200px;
+  padding: 8px;
+  border-radius: 60px;
+}
+
+header .left a i {
+  background-color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+header .left a span {
+  color: white;
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+header img {
+  border-radius: 50px;
+  background-color: black;
+  width: 400px;
+  box-shadow: 10px 20px 50px 5px blueviolet;
+}
+
+h2.separator {
+  padding: 0 80px;
+  font-size: 50px;
+  margin-top: 40px;
+}
+
+.feature {
+  padding: 0 80px;
+  margin: 50px 0 80px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.feature .item {
+  padding: 20px;
+  background-color: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 50px grey;
+  transition: all 0.3s ease;
+}
+
+.feature .item:hover {
+  box-shadow: none;
+}
+
+.feature .item .header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feature .item .header i {
+  font-size: 40px;
+}
+
+.feature .item .header h5 {
+  font-size: 20px;
+}
+
+.feature .item p {
+  margin-top: 10px;
+  padding: 0 4px;
+}
+
+.catalog {
+ padding: 0 80px;
+ margin: 50px 0 80px;
+ display: flex;
+ 
+ justify-content: space-between;
+ gap: 30px;
+}
+
+.catalog .company {
+  padding: 20px;
+  background-color:beige;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px gray;
+  transition: all 0.3s ease;
+}
+
+.catalog .company:hover {
+  box-shadow: none;
+}
+
+.catalog .company .header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.catalog .company .header h5 {
+  font-size: 35px;
+  margin-bottom: 50px;
+}
+
+.catalog .company .header p {
+  font-size: 20px;
+}
+
+
+
+.catalog .company .header img {
+  width: 150px;
+  height: 150px;
+}
